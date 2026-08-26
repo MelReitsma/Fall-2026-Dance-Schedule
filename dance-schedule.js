@@ -1,14 +1,3 @@
-/* ============================================================
-   DANCE STUDIO CLASS SCHEDULE — Wix Custom Element
-   Tag name to use in Wix:  dance-schedule
-   ------------------------------------------------------------
-   TO EDIT YOUR SCHEDULE: change the SCHEDULE data below.
-   Nothing past the SCHEDULE section needs touching.
-   Optional attributes on the element:
-     accent="#B84A62"   — change the accent colour
-     note="..."         — small note shown under the schedule
-   ============================================================ */
-
 const SCHEDULE = [
   {
     section: "Children & Youth",
